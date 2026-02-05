@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine 💘</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container" id="main-container">
+ <div class="image-container">
+    <img src="23a772c8a2587c72f13e1d9bc9d4547d.jpg" class="photo">
+  </div>
+
+<div class="buttons-area">
+  
+
+    <div class="yes-zone">
+      <button onclick="sayYes()">Sí 💖</button>
+    </div>
+
+
+  <div class="no-button">
+      <button id="no" onmouseenter="moveNo()">No 😭</button>
+    </div>
+  
+
+</div>
+</div>
+  <script>
+    function moveNo() {
+      const button = document.getElementById("no");
+      const zone = document.getElementById("main-container");
+
+      const maxX = zone.clientWidth - button.offsetWidth;
+      const maxY = zone.clientHeight - button.offsetHeight;
+
+      const x = Math.random() * maxX;
+      const y = Math.random() * maxY;
+
+      button.style.left = x + "px";
+      button.style.position = "absolute";
+      button.style.top = y + "px";
+    }
+
+     function sayYes() {
+    document.body.innerHTML = `
+      <div class="yes-screen">
+        <h1>YEEEEI 💕🥰💍</h1>
+        <img src="c6f0e2f2f2c568e8be4c128bd402eb8c.jpg" class="kitty" alt="Gatito feliz" width="450">
+      </div>
+    `;
+
+    // 🎈 lanzar globitos
+    for (let i = 0; i < 20; i++) {
+      createBalloon();
+    }
+  }
+
+  function createBalloon() {
+    const balloon = document.createElement("div");
+    balloon.classList.add("balloon");
+    balloon.innerText = "🎈";
+
+    balloon.style.left = Math.random() * 100 + "vw";
+    balloon.style.animationDuration = 3 + Math.random() * 2 + "s";
+
+    document.body.appendChild(balloon);
+
+    // limpiar después
+    setTimeout(() => {
+      balloon.remove();
+    }, 5000);
+  }
+  </script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+ body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 80px;
+      background-color: #f390bc;
+    }
+
+    .image-container {
+      margin-bottom: 30px;
+      
+    }
+
+    .photo {
+      width: 450px;
+      border-radius: 10px;
+      border: none ;
+    }
+
+    /* CONTENEDOR GENERAL */
+    .buttons-area {
+    display: inline-flex;
+      justify-content: center;
+      align-items: center;
+    width: 400px;
+
+      
+    }
+
+    /* ZONA FIJA DEL SÍ */
+    .yes-zone {
+    width: fit-content;
+        margin:5px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    
+    }
+.container{
+  
+}
+    /* ZONA DE MOVIMIENTO DEL NO */
+    .no-zone {
+        width: 100%;
+
+    
+    }
+    .no-button{
+        margin:5px;
+        width: fit-content;
+      overflow: hidden;
+      
+    }
+
+
+    button {
+        width: 100px;
+        height: 50px;
+      font-size: 18px;
+      padding: 10px 20px;
+      cursor: pointer;
+      border-radius: 15px;
+        border: none;
+        background-color: #ee1e47;
+        color: white;
+
+    }
+    #main-container {
+  position: relative; /* referencia del movimiento */
+}
+
+
+/*
+    #no {
+      position: absolute;
+      left: 50px; /* posición inicial 
+      top: 60px;
+    */
+
+    .yes-screen {
+  text-align: center;
+}
+
+.kitty {
+  width: 250px;
+  margin-top: 20px;
+  border-radius: 15px;
+}
+
+/* 🎈 globitos */
+.balloon {
+  position: fixed;
+  bottom: -60px;
+  font-size: 30px;
+  animation: floatUp 4s linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
